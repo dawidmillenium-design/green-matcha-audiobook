@@ -1,91 +1,139 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Green Matcha Club Audiobook Player</title>
-  <style>
-    :root { --green:#1e5d39; --cream:#fcfaf2; --ink:#153125; --gold:#c89f4a; }
-    * { box-sizing:border-box; }
-    body { margin:0; min-height:100vh; font-family:Georgia,serif; color:var(--ink); background:linear-gradient(135deg,#e8f1df,var(--cream)); }
-    main { max-width:900px; margin:auto; padding:52px 24px; }
-    .card { background:#fffdf8; border:1px solid #d8e2cf; border-radius:20px; padding:32px; box-shadow:0 14px 36px #24422b18; }
-    h1 { margin:0; color:var(--green); font-size:clamp(2rem,5vw,3.5rem); }
-    h2 { color:var(--green); margin:30px 0 8px; }
-    .eyebrow { color:var(--gold); font:700 .78rem/1.2 Arial,sans-serif; letter-spacing:.16em; text-transform:uppercase; }
-    .intro { font-size:1.12rem; line-height:1.65; max-width:680px; }
-    label { display:block; font:700 .82rem Arial,sans-serif; letter-spacing:.06em; margin:18px 0 7px; text-transform:uppercase; }
-    select, input[type=range], button { width:100%; }
-    select { padding:12px; border:1px solid #bed0b8; border-radius:9px; background:white; font:1rem Arial,sans-serif; }
-    .controls { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin:24px 0 12px; }
-    button { cursor:pointer; border:0; border-radius:9px; padding:13px 12px; color:white; background:var(--green); font:700 1rem Arial,sans-serif; }
-    button.secondary { background:#557362; } button.stop { background:#8a503d; }
-    .value { color:var(--green); font:700 1rem Arial,sans-serif; }
-    .chapter { padding:20px 0; border-top:1px solid #dce6d7; }
-    .chapter p { white-space:pre-line; line-height:1.68; font-size:1.06rem; }
-    .status { background:#edf5e8; border-radius:8px; padding:12px; font:0.95rem Arial,sans-serif; }
-    small { display:block; margin-top:18px; font:0.9rem/1.5 Arial,sans-serif; color:#53685d; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matcha Foundations: Green Matcha Club Browser Audiobook</title>
+<meta name="description" content="Read and listen to Matcha Foundations in 11 sections, with browser-generated narration, adjustable speed, and practical guidance on matcha tea, whisking, lattes and caffeine.">
 <link rel="canonical" href="https://dawidmillenium-design.github.io/green-matcha-audiobook/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Matcha Foundations: Green Matcha Club Browser Audiobook">
+<meta property="og:description" content="Read and listen to Matcha Foundations in 11 sections, with browser-generated narration, adjustable speed, and practical guidance on matcha tea, whisking, lattes and caffeine.">
+<meta property="og:url" content="https://dawidmillenium-design.github.io/green-matcha-audiobook/">
+<meta property="og:image" content="https://dawidmillenium-design.github.io/green-matcha-audiobook/matcha-foundations.png">
+<meta property="og:image:alt" content="Illustration of matcha bowl, whisk and open book">
+<meta property="og:image:width" content="1120">
+<meta property="og:image:height" content="720">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://dawidmillenium-design.github.io/green-matcha-audiobook/matcha-foundations.png">
+<meta name="twitter:title" content="Matcha Foundations: Green Matcha Club Browser Audiobook">
+<meta name="twitter:description" content="Read and listen to Matcha Foundations in 11 sections, with browser-generated narration, adjustable speed, and practical guidance on matcha tea, whisking, lattes and caffeine.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Matcha Foundations: Green Matcha Club Browser Audiobook", "description": "Read and listen to Matcha Foundations in 11 sections, with browser-generated narration, adjustable speed, and practical guidance on matcha tea, whisking, lattes and caffeine.", "url": "https://dawidmillenium-design.github.io/green-matcha-audiobook/", "inLanguage": "en", "mainEntity": {"@type": "CreativeWork", "name": "Matcha Foundations", "inLanguage": "en", "publisher": {"@type": "Organization", "name": "Green Matcha Club"}, "description": "Educational text with optional live browser-generated narration; no prerecorded audio file is provided."}}</script>
+<style>
+:root{--green:#20593d;--cream:#fcfaf2;--ink:#153125;--gold:#77540d;--paper:#fffdf8}
+*{box-sizing:border-box}
+html{scroll-padding-top:1.25rem}
+body{margin:0;min-height:100vh;font-family:Georgia,serif;color:var(--ink);background:linear-gradient(135deg,#e8f1df,var(--cream));line-height:1.65}
+main{max-width:960px;margin:auto;padding:clamp(12px,4vw,48px)}
+.card{background:var(--paper);border:1px solid #d8e2cf;border-radius:20px;padding:clamp(16px,4vw,32px);box-shadow:0 14px 36px #24422b18}
+h1,h2,h3{color:var(--green);line-height:1.22;overflow-wrap:anywhere}
+h1{margin:0;font-size:clamp(2rem,5vw,3.5rem)}h2{margin:1.6rem 0 .5rem}h3{margin:0 0 .6rem}
+.eyebrow{color:var(--gold);font:700 .82rem/1.2 Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.intro{font-size:1.12rem;max-width:680px}.hero{display:grid;grid-template-columns:1.35fr 1fr;gap:1rem;align-items:center}
+.hero img{width:100%;height:auto;display:block;border-radius:15px}
+label{display:block;font:700 .9rem/1.4 Arial,sans-serif;margin:1rem 0 .4rem}
+select, input[type=range],button{width:100%;min-height:44px}
+select{padding:12px;border:1px solid #53705d;border-radius:9px;background:white;color:var(--ink);font:1rem Arial,sans-serif}
+input[type=range]{accent-color:var(--green)}
+.controls{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:20px 0 12px}
+button{cursor:pointer;border:0;border-radius:9px;padding:13px 12px;color:white;background:var(--green);font:700 1rem/1.3 Arial,sans-serif}
+button.secondary{background:#425e4e}button.stop{background:#85422e}button:disabled{cursor:not-allowed;background:#56685c}
+button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #9c5800;outline-offset:3px}
+a{color:#194f35;text-decoration:underline;text-underline-offset:3px}
+.skip{position:absolute;top:0;left:0;background:white;transform:translateY(-130%);padding:10px}.skip:focus{transform:none;z-index:2}
+.value{color:var(--green);font:700 1rem Arial,sans-serif}
+.player{background:#eaf3e6;border:1px solid #a5b69b;border-radius:16px;padding:clamp(12px,3vw,24px)}
+.status{background:#fffdf8;border:1px solid #a5b69b;border-radius:8px;padding:12px;font:1rem/1.5 Arial,sans-serif}
+.chapter{padding:20px 0;border-top:1px solid #dce6d7;scroll-margin-top:1rem}.chapter p{white-space:pre-line;font-size:1.06rem}
+.chapter .listen{max-width:420px}.toc ol{columns:2;column-gap:2.4rem;padding-left:1.5rem}.toc li{break-inside:avoid;margin:0 0 .55rem}
+small,.muted{display:block;color:#42574a;font:0.95rem/1.55 Arial,sans-serif}
+.notes{border-top:1px solid #dce6d7;padding-top:1rem;margin-top:1rem}
+@media(max-width:580px){.hero{grid-template-columns:1fr}.hero img{max-width:320px;margin:auto}.controls{grid-template-columns:1fr}.toc ol{columns:1}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
 </head>
 <body>
-  <main><div class="card">
-    <div class="eyebrow">Green Matcha Club</div>
-    <h1>Matcha Foundations</h1>
-    <p class="intro">A browser-voice audiobook. Select a Google voice if Chrome offers one, choose your pace, then listen chapter by chapter.</p>
+<a href="#player" class="skip">Skip to the audiobook player</a>
+<main id="main"><div class="card">
+<header class="hero"><div><p class="eyebrow">Green Matcha Club · Listen &amp; read</p><h1>Matcha Foundations</h1><p class="intro">A browser-voice audiobook. Select a Google voice if Chrome offers one, choose your pace, then listen chapter by chapter.</p><p>Explore nine chapters, an opening and a closing, from what matcha is to choosing and whisking your powder, making a latte and understanding caffeine. Every section is available as readable text even without audio.</p></div><img src="matcha-foundations.svg" width="560" height="360" alt="Illustration of a matcha bowl, bamboo whisk and open book"></header>
+<section id="player" class="player" aria-labelledby="player-heading"><h2 id="player-heading">Listen to the audiobook</h2>
+<p>Choose a section and a narrator voice, set the speed, then press Play chapter.</p>
+<label for="chapter-choice">Chapter</label><select id="chapter-choice"><option value="0">Opening</option><option value="1">Chapter 1 — What Is Matcha Tea?</option><option value="2">Chapter 2 — A Short History of Matcha</option><option value="3">Chapter 3 — Matcha and Everyday Wellbeing</option><option value="4">Chapter 4 — Choosing the Right Powder</option><option value="5">Chapter 5 — Ceremonial and Culinary Matcha</option><option value="6">Chapter 6 — Water Temperature</option><option value="7">Chapter 7 — Whisking Smoothly</option><option value="8">Chapter 8 — The Everyday Matcha Latte</option><option value="9">Chapter 9 — How Much Matcha Per Day?</option><option value="10">Closing</option></select>
+<label for="voice">Narrator voice</label><select id="voice"><option value="">Browser default voice</option></select>
+<label for="rate">Narration speed: <span class="value" id="rateValue">0.9×</span></label><input id="rate" type="range" min="0.7" max="1.2" value="0.9" step="0.05">
+<div class="controls"><button id="play" type="button">Play chapter</button><button id="pause" type="button" class="secondary">Pause / resume</button><button id="stop" type="button" class="stop">Stop</button></div>
+<p class="status" id="status" role="status" aria-live="polite">Choose a chapter, then press Play chapter.</p>
+<small>Google-branded voices appear only if they are installed or available in your Chrome/Edge browser. This uses the browser’s Speech Synthesis feature and plays audio live; it does not create an MP3 download. Voice quality and availability depend on your browser and device.</small>
+<noscript><p>JavaScript is disabled. The complete transcript remains available below; enable JavaScript to use browser narration.</p></noscript>
+</section>
+<nav class="toc" aria-labelledby="contents-heading"><h2 id="contents-heading">Chapters and transcript contents</h2><ol><li><a href="#chapter-0">Opening</a></li><li><a href="#chapter-1">Chapter 1 — What Is Matcha Tea?</a></li><li><a href="#chapter-2">Chapter 2 — A Short History of Matcha</a></li><li><a href="#chapter-3">Chapter 3 — Matcha and Everyday Wellbeing</a></li><li><a href="#chapter-4">Chapter 4 — Choosing the Right Powder</a></li><li><a href="#chapter-5">Chapter 5 — Ceremonial and Culinary Matcha</a></li><li><a href="#chapter-6">Chapter 6 — Water Temperature</a></li><li><a href="#chapter-7">Chapter 7 — Whisking Smoothly</a></li><li><a href="#chapter-8">Chapter 8 — The Everyday Matcha Latte</a></li><li><a href="#chapter-9">Chapter 9 — How Much Matcha Per Day?</a></li><li><a href="#chapter-10">Closing</a></li></ol></nav>
+<section id="chapters" aria-labelledby="transcript-heading"><h2 id="transcript-heading">Read the complete audiobook transcript</h2>
+<article class="chapter" id="chapter-0" aria-labelledby="title-0"><h3 id="title-0">Opening</h3><p class="transcript">Welcome to Green Matcha Club—a place for slowing down, learning something useful, and enjoying matcha in a way that fits real life. Whether you are holding your first tin of bright green powder, trying to make a café-style latte at home, or simply curious about matcha, you are in the right place. In this audiobook, we will explore what matcha is, where it comes from, how to choose it, and how to prepare it with confidence. There is no test and no need to rush. One cup at a time, you can create a ritual that feels like your own.</p><button type="button" class="listen" data-index="0" aria-label="Listen to Opening">Listen to this chapter</button></article>
+<article class="chapter" id="chapter-1" aria-labelledby="title-1"><h3 id="title-1">Chapter 1 — What Is Matcha Tea?</h3><p class="transcript">Matcha is a finely ground green tea powder made from specially grown tea leaves. Unlike ordinary loose-leaf tea, where leaves are steeped and then removed, matcha is whisked into water and consumed as part of the drink itself. Good matcha may taste fresh, gently grassy, savoury, and softly sweet. Water temperature, freshness, quality, and technique all shape the final cup. Traditionally, matcha is prepared in a bowl with hot—not boiling—water and a bamboo whisk. Today it also belongs in iced drinks, lattes, smoothies, cakes, and desserts.</p><button type="button" class="listen" data-index="1" aria-label="Listen to Chapter 1 — What Is Matcha Tea?">Listen to this chapter</button></article>
+<article class="chapter" id="chapter-2" aria-labelledby="title-2"><h3 id="title-2">Chapter 2 — A Short History of Matcha</h3><p class="transcript">The story of powdered tea reaches back to China, where tea was sometimes prepared in ground form centuries ago. The practice travelled to Japan, where it developed into the matcha tradition known today. Preparing matcha became more than a way to drink tea. It became a considered practice shaped by attention, hospitality, and calm. Today, matcha moves easily between old and new worlds: a quiet bowl, an iced latte on a warm afternoon, or a dessert shared with friends.</p><button type="button" class="listen" data-index="2" aria-label="Listen to Chapter 2 — A Short History of Matcha">Listen to this chapter</button></article>
+<article class="chapter" id="chapter-3" aria-labelledby="title-3"><h3 id="title-3">Chapter 3 — Matcha and Everyday Wellbeing</h3><p class="transcript">Many people choose matcha because it feels like a steadier alternative to their usual morning drink. Matcha naturally contains caffeine and L-theanine. Individual experiences vary, but some people find the combination calm and alert. Keep the promise realistic: matcha is not a magic cure, a replacement for sleep, or a substitute for medical care. It can be a satisfying part of a balanced lifestyle. If you are sensitive to caffeine, pregnant, take medication, or have a health condition, seek personal advice from a qualified clinician.</p><button type="button" class="listen" data-index="3" aria-label="Listen to Chapter 3 — Matcha and Everyday Wellbeing">Listen to this chapter</button></article>
+<article class="chapter" id="chapter-4" aria-labelledby="title-4"><h3 id="title-4">Chapter 4 — Choosing the Right Powder</h3><p class="transcript">Start with the use you have in mind. If you want to drink matcha simply with water, choose a fresh powder with an inviting green colour and a flavour you enjoy. If you plan to blend it with milk, fruit, chocolate, or bake with it, a more robust option may be a better fit. Freshness matters: store the powder sealed in a cool, dark place. The best matcha is not automatically the most expensive one. It is the one that suits the drink or recipe you want to make.</p><button type="button" class="listen" data-index="4" aria-label="Listen to Chapter 4 — Choosing the Right Powder">Listen to this chapter</button></article>
+<article class="chapter" id="chapter-5" aria-labelledby="title-5"><h3 id="title-5">Chapter 5 — Ceremonial and Culinary Matcha</h3><p class="transcript">Ceremonial grade matcha is usually chosen for drinking with water, where its smoother, more delicate flavour can be appreciated. Culinary grade matcha is designed to hold its character when paired with milk or other ingredients. In a latte, smoothie, cake, cookie, or cream filling, that stronger profile can be exactly what you need. Neither is a lesser choice. They simply have different jobs.</p><button type="button" class="listen" data-index="5" aria-label="Listen to Chapter 5 — Ceremonial and Culinary Matcha">Listen to this chapter</button></article>
+<article class="chapter" id="chapter-6" aria-labelledby="title-6"><h3 id="title-6">Chapter 6 — Water Temperature</h3><p class="transcript">The most common mistake with matcha is using water that is too hot. Boiling water can make the drink taste more bitter and hide its rounded notes. For a balanced bowl, use water that has cooled slightly after boiling—often around seventy to eighty degrees Celsius. Add a small amount first to make a smooth paste, then add the remaining water and whisk. If the drink tastes too bitter, try cooler water next time.</p><button type="button" class="listen" data-index="6" aria-label="Listen to Chapter 6 — Water Temperature">Listen to this chapter</button></article>
+<article class="chapter" id="chapter-7" aria-labelledby="title-7"><h3 id="title-7">Chapter 7 — Whisking Smoothly</h3><p class="transcript">Sift your matcha into a bowl if you can. Add a small splash of warm water and make a smooth paste. Then add the remaining water. Whisk quickly with a light back-and-forth motion, like making a gentle letter M or W. You are looking for a smooth texture and a light layer of foam. A traditional bamboo whisk is lovely, but it is not essential. A small kitchen whisk or milk frother can help you get started.</p><button type="button" class="listen" data-index="7" aria-label="Listen to Chapter 7 — Whisking Smoothly">Listen to this chapter</button></article>
+<article class="chapter" id="chapter-8" aria-labelledby="title-8"><h3 id="title-8">Chapter 8 — The Everyday Matcha Latte</h3><p class="transcript">A matcha latte begins with a smooth matcha base: powder, a little warm water, and a whisk. Then add warm or cold milk—dairy or plant-based—and sweeten only if you enjoy it. For an iced latte, make the matcha concentrate first, then pour it over ice and milk. Start simple, then adjust one element at a time. The aim is a drink that makes your day feel a little better—not one more complicated task.</p><button type="button" class="listen" data-index="8" aria-label="Listen to Chapter 8 — The Everyday Matcha Latte">Listen to this chapter</button></article>
+<article class="chapter" id="chapter-9" aria-labelledby="title-9"><h3 id="title-9">Chapter 9 — How Much Matcha Per Day?</h3><p class="transcript">For many adults, one serving of matcha a day is a comfortable place to start. Caffeine sensitivity varies widely. Pay attention to your signals: if matcha affects sleep or makes you feel restless, reduce the amount or drink it earlier in the day. Be careful with caffeine from several sources at once. There is no single correct matcha routine—only the one that is enjoyable, sustainable, and right for you.</p><button type="button" class="listen" data-index="9" aria-label="Listen to Chapter 9 — How Much Matcha Per Day?">Listen to this chapter</button></article>
+<article class="chapter" id="chapter-10" aria-labelledby="title-10"><h3 id="title-10">Closing</h3><p class="transcript">You now have the essentials: what matcha is, how it became part of tea culture, how to choose it, how to prepare it, and how to make it a thoughtful part of your day. Start with one small ritual. Choose your powder. Use water that is not too hot. Whisk with a little patience. Taste, notice, and make one adjustment next time. Thank you for listening to Green Matcha Club: Matcha Foundations.</p><button type="button" class="listen" data-index="10" aria-label="Listen to Closing">Listen to this chapter</button></article>
 
-    <label for="voice">Narrator voice</label><select id="voice"><option>Loading available voices…</option></select>
-    <label for="rate">Narration speed: <span class="value" id="rateValue">0.9×</span></label><input id="rate" type="range" min="0.7" max="1.2" value="0.9" step="0.05">
-    <div class="controls"><button id="play">Play chapter</button><button class="secondary" id="pause">Pause / resume</button><button class="stop" id="stop">Stop</button></div>
-    <p class="status" id="status" aria-live="polite">Choose a chapter below, then press Play chapter.</p>
-
-    <section id="chapters"></section>
-    <small>Google-branded voices appear only if they are installed or available in your Chrome/Edge browser. This uses the browser’s Speech Synthesis feature and plays audio live; it does not create an MP3 download.</small>
-  </div></main>
-
-  <script>
-    const chapters = [
-      ["Opening", `Welcome to Green Matcha Club—a place for slowing down, learning something useful, and enjoying matcha in a way that fits real life. Whether you are holding your first tin of bright green powder, trying to make a café-style latte at home, or simply curious about matcha, you are in the right place. In this audiobook, we will explore what matcha is, where it comes from, how to choose it, and how to prepare it with confidence. There is no test and no need to rush. One cup at a time, you can create a ritual that feels like your own.`],
-      ["Chapter 1 — What Is Matcha Tea?", `Matcha is a finely ground green tea powder made from specially grown tea leaves. Unlike ordinary loose-leaf tea, where leaves are steeped and then removed, matcha is whisked into water and consumed as part of the drink itself. Good matcha may taste fresh, gently grassy, savoury, and softly sweet. Water temperature, freshness, quality, and technique all shape the final cup. Traditionally, matcha is prepared in a bowl with hot—not boiling—water and a bamboo whisk. Today it also belongs in iced drinks, lattes, smoothies, cakes, and desserts.`],
-      ["Chapter 2 — A Short History of Matcha", `The story of powdered tea reaches back to China, where tea was sometimes prepared in ground form centuries ago. The practice travelled to Japan, where it developed into the matcha tradition known today. Preparing matcha became more than a way to drink tea. It became a considered practice shaped by attention, hospitality, and calm. Today, matcha moves easily between old and new worlds: a quiet bowl, an iced latte on a warm afternoon, or a dessert shared with friends.`],
-      ["Chapter 3 — Matcha and Everyday Wellbeing", `Many people choose matcha because it feels like a steadier alternative to their usual morning drink. Matcha naturally contains caffeine and L-theanine. Individual experiences vary, but some people find the combination calm and alert. Keep the promise realistic: matcha is not a magic cure, a replacement for sleep, or a substitute for medical care. It can be a satisfying part of a balanced lifestyle. If you are sensitive to caffeine, pregnant, take medication, or have a health condition, seek personal advice from a qualified clinician.`],
-      ["Chapter 4 — Choosing the Right Powder", `Start with the use you have in mind. If you want to drink matcha simply with water, choose a fresh powder with an inviting green colour and a flavour you enjoy. If you plan to blend it with milk, fruit, chocolate, or bake with it, a more robust option may be a better fit. Freshness matters: store the powder sealed in a cool, dark place. The best matcha is not automatically the most expensive one. It is the one that suits the drink or recipe you want to make.`],
-      ["Chapter 5 — Ceremonial and Culinary Matcha", `Ceremonial grade matcha is usually chosen for drinking with water, where its smoother, more delicate flavour can be appreciated. Culinary grade matcha is designed to hold its character when paired with milk or other ingredients. In a latte, smoothie, cake, cookie, or cream filling, that stronger profile can be exactly what you need. Neither is a lesser choice. They simply have different jobs.`],
-      ["Chapter 6 — Water Temperature", `The most common mistake with matcha is using water that is too hot. Boiling water can make the drink taste more bitter and hide its rounded notes. For a balanced bowl, use water that has cooled slightly after boiling—often around seventy to eighty degrees Celsius. Add a small amount first to make a smooth paste, then add the remaining water and whisk. If the drink tastes too bitter, try cooler water next time.`],
-      ["Chapter 7 — Whisking Smoothly", `Sift your matcha into a bowl if you can. Add a small splash of warm water and make a smooth paste. Then add the remaining water. Whisk quickly with a light back-and-forth motion, like making a gentle letter M or W. You are looking for a smooth texture and a light layer of foam. A traditional bamboo whisk is lovely, but it is not essential. A small kitchen whisk or milk frother can help you get started.`],
-      ["Chapter 8 — The Everyday Matcha Latte", `A matcha latte begins with a smooth matcha base: powder, a little warm water, and a whisk. Then add warm or cold milk—dairy or plant-based—and sweeten only if you enjoy it. For an iced latte, make the matcha concentrate first, then pour it over ice and milk. Start simple, then adjust one element at a time. The aim is a drink that makes your day feel a little better—not one more complicated task.`],
-      ["Chapter 9 — How Much Matcha Per Day?", `For many adults, one serving of matcha a day is a comfortable place to start. Caffeine sensitivity varies widely. Pay attention to your signals: if matcha affects sleep or makes you feel restless, reduce the amount or drink it earlier in the day. Be careful with caffeine from several sources at once. There is no single correct matcha routine—only the one that is enjoyable, sustainable, and right for you.`],
-      ["Closing", `You now have the essentials: what matcha is, how it became part of tea culture, how to choose it, how to prepare it, and how to make it a thoughtful part of your day. Start with one small ritual. Choose your powder. Use water that is not too hot. Whisk with a little patience. Taste, notice, and make one adjustment next time. Thank you for listening to Green Matcha Club: Matcha Foundations.`]
-    ];
-    let active = 0, voices = [], speaking = false;
-    const voiceSelect = document.querySelector('#voice'), status = document.querySelector('#status');
-    const chapterWrap = document.querySelector('#chapters');
-    chapters.forEach(([title, text], index) => {
-      const item = document.createElement('article'); item.className = 'chapter';
-      item.innerHTML = `<h2>${title}</h2><p>${text}</p><button data-index="${index}">Listen to this chapter</button>`;
-      item.querySelector('button').onclick = () => { active = index; speak(); };
-      chapterWrap.appendChild(item);
-    });
-    function loadVoices() {
-      voices = speechSynthesis.getVoices(); voiceSelect.innerHTML = '';
-      voices.forEach((voice, i) => { const o = new Option(`${voice.name} — ${voice.lang}`, i); if (/google.*english/i.test(voice.name)) o.selected = true; voiceSelect.add(o); });
-      if (!voices.length) voiceSelect.innerHTML = '<option>Voice list is not ready—wait a moment and refresh.</option>';
-    }
-    function speak() {
-      speechSynthesis.cancel();
-      const utterance = new SpeechSynthesisUtterance(chapters[active][1]);
-      utterance.rate = Number(document.querySelector('#rate').value);
-      utterance.voice = voices[Number(voiceSelect.value)] || null;
-      utterance.onstart = () => { speaking = true; status.textContent = `Playing: ${chapters[active][0]}`; };
-      utterance.onend = () => { speaking = false; status.textContent = `Finished: ${chapters[active][0]}`; };
-      utterance.onerror = () => { speaking = false; status.textContent = 'Playback stopped. Please try again.'; };
-      speechSynthesis.speak(utterance);
-    }
-    document.querySelector('#play').onclick = speak;
-    document.querySelector('#pause').onclick = () => { if (speaking && !speechSynthesis.paused) speechSynthesis.pause(); else speechSynthesis.resume(); };
-    document.querySelector('#stop').onclick = () => { speechSynthesis.cancel(); speaking = false; status.textContent = 'Playback stopped.'; };
-    document.querySelector('#rate').oninput = e => document.querySelector('#rateValue').textContent = `${e.target.value}×`;
-    speechSynthesis.onvoiceschanged = loadVoices; loadVoices();
-  </script>
+</section>
+<section class="notes" aria-labelledby="sources-heading"><h2 id="sources-heading">Further reading and evidence</h2><p>The audiobook is an introductory educational guide, not a medical recommendation. For details and current guidance, use these sources:</p>
+<ul><li><a href="https://www.maff.go.jp/e/policies/market/dento_syoku/menu/uzi_tea.html">Japan Ministry of Agriculture, Forestry and Fisheries: Uji tea</a> — powdered tencha and the development of Japanese tea culture.</li>
+<li><a href="https://ippodotea.com/blogs/recipes-to-brew-japanese-tea/usucha-thin-matcha">Ippodo Tea: how to whisk thin matcha</a> — a tea producer’s preparation example, including 80°C water and sifting.</li>
+<li><a href="https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much">US FDA: how much caffeine is too much?</a> — individual sensitivity and general guidance for adults. Talk to a qualified clinician for personalized advice.</li></ul>
+<p><strong>Buying note:</strong> Use the labels “ceremonial” and “culinary” as practical suggestions, not as proof of an independently certified grade or a health benefit. Taste, freshness, origin and intended preparation matter.</p>
+</section>
+<section class="notes" aria-labelledby="about-heading"><h2 id="about-heading">About this edition</h2><p>Green Matcha Club is the editorial identity of this audiobook. The original chapter transcript is preserved. This edition uses AI-assisted editorial formatting and browser-generated synthetic narration, not a recorded human narrator. Sources are provided for further reading; this page does not claim clinical review, first-hand producer verification or formal certification. Use primary sources for factual questions and check product-specific details with the supplier.</p>
+<p>Continue learning with the <a href="https://dawidmillenium-design.github.io/matcha-maya-blog/">Matcha Maya blog</a> for related matcha content. Readers interested in website publishing can visit the <a href="https://dawidmillenium-design.github.io/seohobbyexpertschool/">SEO Hobby Expert School</a>.</p>
+</section>
+</div></main>
+<script>
+(() => {
+  const chapters = [...document.querySelectorAll('.chapter')].map(item => ({
+    title: item.querySelector('h3').textContent, text: item.querySelector('.transcript').textContent
+  }));
+  const voiceSelect=document.querySelector('#voice'), choice=document.querySelector('#chapter-choice'), status=document.querySelector('#status'), rate=document.querySelector('#rate');
+  const play=document.querySelector('#play'), pause=document.querySelector('#pause'), stop=document.querySelector('#stop'), listen=[...document.querySelectorAll('.listen')];
+  let voices=[], current=null, generation=0;
+  const synth=window.speechSynthesis;
+  rate.addEventListener('input',()=>{document.querySelector('#rateValue').textContent=rate.value+'×';});
+  if(!synth || !window.SpeechSynthesisUtterance){
+    status.textContent='Browser narration is unavailable. You can still read every section below.';
+    [voiceSelect,rate,choice,play,pause,stop,...listen].forEach(el=>el.disabled=true); return;
+  }
+  const loadVoices=()=>{
+    const prev=voiceSelect.value; voices=synth.getVoices();
+    voiceSelect.replaceChildren(new Option('Browser default voice',''));
+    voices.forEach((v,i)=>voiceSelect.add(new Option(v.name+' — '+v.lang, String(i))));
+    if(prev!==''&&voices[Number(prev)]) voiceSelect.value=prev;
+    else {const google=voices.findIndex(v=>/google.*english/i.test(v.name)); if(google>=0) voiceSelect.value=String(google);}
+  };
+  function speak(){
+    const index=Number(choice.value), chapter=chapters[index]; if(!chapter) return;
+    const token=++generation; current=null; synth.cancel();
+    const utterance=new SpeechSynthesisUtterance(chapter.text);
+    utterance.lang='en'; utterance.rate=Number(rate.value);
+    if(voiceSelect.value!=='') utterance.voice=voices[Number(voiceSelect.value)]||null;
+    current=utterance;
+    const update=(message)=>{if(token===generation) status.textContent=message;};
+    utterance.onstart=()=>update('Playing: '+chapter.title);
+    utterance.onpause=()=>update('Paused: '+chapter.title);
+    utterance.onresume=()=>update('Playing: '+chapter.title);
+    utterance.onend=()=>{if(token===generation){current=null;update('Finished: '+chapter.title);}};
+    utterance.onerror=()=>{if(token===generation){current=null;update('Playback unavailable or stopped. Check your browser voice, or read the transcript.');}};
+    update('Preparing: '+chapter.title);
+    try{synth.speak(utterance);}catch(err){if(token===generation){current=null;update('Playback unavailable. Try another voice or read the transcript.');}}
+  }
+  listen.forEach(btn=>btn.addEventListener('click',()=>{choice.value=btn.dataset.index;speak();}));
+  play.addEventListener('click',speak);
+  pause.addEventListener('click',()=>{if(!current){status.textContent='Choose a chapter and start playback first.';return;}if(synth.paused){synth.resume();}else{synth.pause();}});
+  stop.addEventListener('click',()=>{++generation;current=null;synth.cancel();status.textContent='Playback stopped.';});
+  synth.addEventListener('voiceschanged',loadVoices); loadVoices();
+})();
+</script>
 </body>
 </html>
