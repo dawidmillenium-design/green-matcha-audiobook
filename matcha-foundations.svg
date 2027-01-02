@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="360" viewBox="0 0 560 360">
+<title>Matcha Foundations: tea bowl and open book</title>
+<rect width="560" height="360" rx="24" fill="#e0ead7"/>
+<circle cx="409" cy="83" r="60" fill="#ead3a0"/>
+<path d="M0 298 Q190 235 350 288 T560 271V360H0Z" fill="#a9c3a0"/>
+<path d="M42 230 Q175 181 275 245 Q375 181 517 229L507 320Q373 287 275 330Q163 289 51 319Z" fill="#fffdf8" stroke="#244934" stroke-width="3"/>
+<path d="M275 245V330M73 242Q166 221 246 256M81 260Q166 240 246 273M88 279Q171 259 246 291M302 256Q387 222 482 242M302 274Q390 241 475 260M302 291Q385 262 465 278" fill="none" stroke="#78916b" stroke-width="3" stroke-linecap="round"/>
+<ellipse cx="194" cy="204" rx="113" ry="19" fill="#a7b69a" opacity=".55"/>
+<path d="M91 128Q105 218 194 220Q283 218 298 128Z" fill="#285d42" stroke="#173e2a" stroke-width="3"/>
+<ellipse cx="194" cy="128" rx="104" ry="30" fill="#507f43" stroke="#173e2a" stroke-width="4"/>
+<ellipse cx="194" cy="129" rx="91" ry="22" fill="#98ba49"/>
+<path d="M151 126Q172 114 187 125T217 128Q230 137 247 129M145 135Q173 143 191 135" stroke="#e4ecc0" stroke-width="4" fill="none" stroke-linecap="round"/>
+<g transform="translate(366 141) rotate(18)"><path d="M-15-61H15L13 20H-13Z" fill="#c59d58" stroke="#725020" stroke-width="3"/><path d="M-13 20C-42 52-47 87-25 94M-8 20C-27 58-28 86-11 94M0 20V96M8 20C27 58 28 86 11 94M13 20C42 52 47 87 25 94" fill="none" stroke="#86612e" stroke-width="4" stroke-linecap="round"/></g>
+</svg>
